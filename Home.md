@@ -9,7 +9,13 @@ I originally wrote this for the actual CHIA command line client but after seeing
 
 You need to add your farmer/pool public keys to work with MADMAX's plotter.
 
-Click enable on 2nd temp directory to use it but that is optional.
+Click enable 2nd temporary directory (optional)
+
+Click Swap temporary drives after every plot. (optional)
+
+Click Enable Buckets3 and enter desired number of buckets. (optional)
+
+Click Wait for plot copy to finish before proceeding. (optional)
 
 ![App settings image](https://github.com/xTheJakalx/SimpleChiaMADMAXPlotterGUI/blob/main/SCP_Settings.PNG)
 
