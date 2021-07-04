@@ -20,4 +20,6 @@ Download MADMAX's source code and build it yourself from here [https://github.co
 
 ![https://github.com/xTheJakalx/SimpleChiaMADMAXPlotterGUI/blob/main/SCP_Main.PNG](https://github.com/xTheJakalx/SimpleChiaMADMAXPlotterGUI/blob/main/SCP_Main.PNG)
 
-**6.** If all went well you should now be able to click Build Plots and it will open a command prompt and start building your plots.
+**6.** 0.0.7 options: Click swap temporary drives to make MADMAX alternate the temporary drives every plot (only usable with 2nd temporary drive). Enable Buckets3: By default 0.0.7 will use 256 buckets for phase 3+4, if you want to use something else click enable and enter a new number. Wait for plot: Click this If you want the plotter to wait till its finished copying the plot to the final directory before finishing.
+
+**7.** If all went well you should now be able to click Build Plots and it will open a command prompt and start building your plots.
