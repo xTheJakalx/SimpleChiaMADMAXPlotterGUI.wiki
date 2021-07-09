@@ -5,9 +5,9 @@
 
 I originally wrote this for the actual CHIA command line client but after seeing how fast MADMAX's plotter was i made this alternate. Using this app is pretty straight forward and if you can use the actual CHIA GUI Client then you can use this app!
 
+![App main image](https://github.com/xTheJakalx/SimpleChiaMADMAXPlotterGUI/blob/main/SCP_Main_0.1.1.PNG)
 
-
-You need to add your farmer/pool public keys to work with MADMAX's plotter.
+You need to add your farmer/pool public keys to work with MADMAX's plotter, alternately you can use a NFT contract address instead of a pool public key to make portable plots for pools
 
 Click enable 2nd temporary directory (optional)
 
